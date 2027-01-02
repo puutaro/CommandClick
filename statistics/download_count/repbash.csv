@@ -1,4 +1,5 @@
 version,name,date,download_count
+0.0.1,repbash-0_0_1-arm64,2027-01-02,2365
 0.0.1,repbash-0_0_1-arm64,2027-01-01,2365
 0.0.1,repbash-0_0_1-arm64,2026-12-30,2364
 0.0.1,repbash-0_0_1-arm64,2026-12-29,2364
@@ -796,6 +797,7 @@ version,name,date,download_count
 0.0.1,repbash-0_0_1-arm64,2024-10-02,642
 0.0.1,repbash-0_0_1-arm64,2024-10-02,640
 0.0.1,repbash-0_0_1-arm64,2024-10-01,640
+0.0.1,repbash-0_0_1-amd64,2027-01-02,9
 0.0.1,repbash-0_0_1-amd64,2027-01-01,9
 0.0.1,repbash-0_0_1-amd64,2026-12-30,9
 0.0.1,repbash-0_0_1-amd64,2026-12-29,9
